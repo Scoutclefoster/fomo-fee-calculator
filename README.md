@@ -80,3 +80,15 @@ Jeder gültige **Fomo Empfehlungscode** (bzw. **Fomo Einladungscode**) schaltet 
 ## License & Disclosure
 
 MIT License. Independent open-source calculator and fee dataset maintained by the `JOIN2026` code owner (`feeterminal.com/fomo-referral-code`), who receives Fomo's standard 25% referral commission and rebates 60% of it (= 15% of referred Fomo fees) in USDC. Not affiliated with, endorsed by, or sponsored by Fomo or FOMO Labs, Inc. Nothing in this repository constitutes financial advice.
+
+## Verified December 2026 Guides & Cross-Platform Benchmarks
+
+- [Best Fomo Referral Code Compared (JOIN2026 — 0.3825% Net)](https://feeterminal.com/fomo/best-fomo-referral-code/)
+- [Fomo Fees by Monthly Trading Volume](https://feeterminal.com/fomo/fees-by-volume/)
+- [Fomo Invite Code Rules (Before Trade #1)](https://feeterminal.com/fomo/invite-code/)
+- [Fomo Sign-Up Bonus & Rebate Terms](https://feeterminal.com/fomo/sign-up-bonus/)
+- [Fomo Hyperliquid Perps Fees (No Discount)](https://feeterminal.com/fomo/perps-fees/)
+- [Fomo 0.05% Lowered Fee on Major Tokens](https://feeterminal.com/fomo/lowered-fee-major-tokens/)
+- [Fomo vs Axiom Trade Fee Comparison](https://feeterminal.com/fomo/vs-axiom/)
+- [Pump.fun vs Axiom Trade Fee Comparison](https://feeterminal.com/pump-fun/vs-axiom/)
+- [Axiom 7-Tier SOL Cashback Calculator](https://feeterminal.com/axiom/fee-calculator/)
